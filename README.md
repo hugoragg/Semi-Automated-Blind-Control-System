@@ -181,5 +181,5 @@ The system continuously:
 
 ## Author
 
-Hugo Raggini Paternain
+Hugo Raggini Paternain and 
 Javier Muñoz Magro
